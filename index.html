@@ -349,6 +349,21 @@ footer strong{color:var(--ink);font-size:15px}
 .qcard .chk label,.dialog .chk label{flex:1;min-width:0;margin:0;font-weight:500}
 .ok:focus{outline:none}
 .hero-firm{margin:0;text-align:center;font-weight:800;font-size:22px;letter-spacing:-.03em;color:#173f32;line-height:1.3}
+
+.benefit-list{list-style:none;margin:0;padding:36px 0 8px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.benefit-list li{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:148px;padding:22px 14px 20px;background:#fff;border:1px solid #e3dcd0;border-radius:16px;text-align:center;box-shadow:0 10px 24px rgba(23,42,36,.05)}
+.benefit-ico{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#173f32;color:#f4efe6;flex:none}
+.benefit-ico svg{width:22px;height:22px}
+.benefit-list strong{font-size:18px;font-weight:800;letter-spacing:-.04em;line-height:1.35;color:#173f32;word-break:keep-all}
+.benefit-list em{font-style:normal;color:#b8862f}
+@media (max-width:768px){
+  .benefit-list{grid-template-columns:1fr 1fr;gap:10px;padding:28px 0 4px}
+  .benefit-list li{min-height:132px;padding:18px 10px 16px;border-radius:14px;gap:10px}
+  .benefit-ico{width:40px;height:40px}
+  .benefit-list strong{font-size:16px}
+}
+.thanks-more{justify-content:center;align-items:center;justify-self:center;grid-column:1 / -1;width:max-content;margin-left:auto;margin-right:auto}
+
 </style>
 </head>
 <body>
@@ -426,6 +441,36 @@ footer strong{color:var(--ink);font-size:15px}
         <h2>골든타임은 언제일까요?</h2>
         <p>지금이 바로 골든타임 입니다. 상황이 더 나빠지기 전에 회생/파산을 준비해야 합니다.</p>
       </article>
+    </section>
+
+
+    <section class="benefits" aria-label="상담 안내">
+      <ul class="benefit-list">
+        <li>
+          <span class="benefit-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></svg></span>
+          <strong>채권추심<br>즉시 중단</strong>
+        </li>
+        <li>
+          <span class="benefit-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15l3-4 3 2 4-6"/></svg></span>
+          <strong>최대 <em>95%</em><br>채무 감면</strong>
+        </li>
+        <li>
+          <span class="benefit-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
+          <strong>신청부터<br>사후 관리까지</strong>
+        </li>
+        <li>
+          <span class="benefit-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M16 7H10a3 3 0 0 0 0 6h4a3 3 0 0 1 0 6H8"/></svg></span>
+          <strong>타사대비<br>낮은 수임료</strong>
+        </li>
+        <li>
+          <span class="benefit-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15 9l-6 6"/><path d="M9.5 9.5h.01"/><path d="M14.5 14.5h.01"/></svg></span>
+          <strong>이자 <em>100%</em><br>탕감</strong>
+        </li>
+        <li>
+          <span class="benefit-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg></span>
+          <strong>분할 납부</strong>
+        </li>
+      </ul>
     </section>
 
     <section aria-labelledby="exh">
