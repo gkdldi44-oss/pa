@@ -342,6 +342,16 @@ footer strong{color:var(--ink);font-size:15px}
   #faq.sit .sit-chip{font-size:12px;padding:4px 8px}
 }
 
+/* SMS 인증 */
+.sms-row{display:flex;gap:8px;align-items:stretch}
+.sms-row input{flex:1;min-width:0;width:auto}
+.qcard .sms-row .btn,.dialog .sms-row .btn{width:auto;flex:none;margin-top:0;min-height:0;padding:0 14px;font-size:15px;white-space:nowrap}
+.sms-row .sms-timer{flex:none;align-self:center;min-width:3.2em;text-align:center;font-weight:700;color:var(--warn)}
+.sms-note{margin:6px 0 0;font-size:14px;color:var(--pine);font-weight:700}
+.sms-note:empty{display:none}
+.sms-note.bad{color:var(--warn)}
+.sms-note.good{color:#1b7a3a}
+.sms-row input[readonly]{background:#f4f1ea;color:#555}
 .qcard select,.dialog select{width:100%;font:inherit;font-size:16px;padding:12px;border:1px solid #c9c1b2;border-radius:10px;background:#fff;color:inherit}
 .qcard .chk input,.dialog .chk input{width:20px;height:20px;flex:none;padding:0;border-radius:4px}
 .qcard .chk label,.dialog .chk label{flex:1;min-width:0;margin:0;font-weight:500}
@@ -411,7 +421,19 @@ footer strong{color:var(--ink);font-size:15px}
         <label for="qt-name">이름</label>
         <input id="qt-name" name="name" type="text" autocomplete="name">
         <label for="qt-phone">휴대폰 번호</label>
+        <div class="sms-row">
         <input id="qt-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel">
+        <button type="button" class="btn line sms-send">인증번호 받기</button>
+        </div>
+        <p class="sms-note" role="status"></p>
+        <div class="sms-code" hidden>
+        <label for="qt-code">인증번호</label>
+        <div class="sms-row">
+        <input id="qt-code" name="code" type="text" inputmode="numeric" maxlength="6" autocomplete="one-time-code">
+        <span class="sms-timer" aria-live="off">3:00</span>
+        <button type="button" class="btn line sms-check">확인</button>
+        </div>
+        </div>
         <label for="qt-region">지역</label>
         <select id="qt-region" name="region"><option value="">선택</option><option>서울특별시</option><option>부산광역시</option><option>대구광역시</option><option>인천광역시</option><option>광주광역시</option><option>대전광역시</option><option>울산광역시</option><option>세종특별자치시</option><option>경기도</option><option>강원특별자치도</option><option>충청북도</option><option>충청남도</option><option>전북특별자치도</option><option>전라남도</option><option>경상북도</option><option>경상남도</option><option>제주특별자치도</option></select>
         <label for="qt-debt">부채</label>
@@ -631,7 +653,19 @@ footer strong{color:var(--ink);font-size:15px}
         <label for="qm-name">이름</label>
         <input id="qm-name" name="name" type="text" autocomplete="name">
         <label for="qm-phone">휴대폰 번호</label>
+        <div class="sms-row">
         <input id="qm-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel">
+        <button type="button" class="btn line sms-send">인증번호 받기</button>
+        </div>
+        <p class="sms-note" role="status"></p>
+        <div class="sms-code" hidden>
+        <label for="qm-code">인증번호</label>
+        <div class="sms-row">
+        <input id="qm-code" name="code" type="text" inputmode="numeric" maxlength="6" autocomplete="one-time-code">
+        <span class="sms-timer" aria-live="off">3:00</span>
+        <button type="button" class="btn line sms-check">확인</button>
+        </div>
+        </div>
         <label for="qm-region">지역</label>
         <select id="qm-region" name="region"><option value="">선택</option><option>서울특별시</option><option>부산광역시</option><option>대구광역시</option><option>인천광역시</option><option>광주광역시</option><option>대전광역시</option><option>울산광역시</option><option>세종특별자치시</option><option>경기도</option><option>강원특별자치도</option><option>충청북도</option><option>충청남도</option><option>전북특별자치도</option><option>전라남도</option><option>경상북도</option><option>경상남도</option><option>제주특별자치도</option></select>
         <label for="qm-debt">부채</label>
@@ -788,7 +822,19 @@ footer strong{color:var(--ink);font-size:15px}
       <label for="q-name">이름</label>
         <input id="q-name" name="name" type="text" autocomplete="name">
         <label for="q-phone">휴대폰 번호</label>
+        <div class="sms-row">
         <input id="q-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel">
+        <button type="button" class="btn line sms-send">인증번호 받기</button>
+        </div>
+        <p class="sms-note" role="status"></p>
+        <div class="sms-code" hidden>
+        <label for="q-code">인증번호</label>
+        <div class="sms-row">
+        <input id="q-code" name="code" type="text" inputmode="numeric" maxlength="6" autocomplete="one-time-code">
+        <span class="sms-timer" aria-live="off">3:00</span>
+        <button type="button" class="btn line sms-check">확인</button>
+        </div>
+        </div>
         <label for="q-region">지역</label>
         <select id="q-region" name="region"><option value="">선택</option><option>서울특별시</option><option>부산광역시</option><option>대구광역시</option><option>인천광역시</option><option>광주광역시</option><option>대전광역시</option><option>울산광역시</option><option>세종특별자치시</option><option>경기도</option><option>강원특별자치도</option><option>충청북도</option><option>충청남도</option><option>전북특별자치도</option><option>전라남도</option><option>경상북도</option><option>경상남도</option><option>제주특별자치도</option></select>
         <label for="q-debt">부채</label>
@@ -872,6 +918,183 @@ function leadPayload(name, phone, region, debt){
     userAgent: navigator.userAgent
   };
 }
+/* SMS 인증: 인증번호 발송·확인은 서버(https://101-79-22-176.sslip.io)에서 처리합니다. */
+var SMS_API = "https://101-79-22-176.sslip.io";
+function smsPost(path, data){
+  return fetch(SMS_API + path, {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(data)})
+    .then(function(res){ return res.json().catch(function(){ return {}; }).then(function(j){ return {status:res.status, body:j || {}}; }); });
+}
+function setupSms(form){
+  var phoneEl = form.querySelector('[name="phone"]');
+  var sendBtn = form.querySelector(".sms-send");
+  var box = form.querySelector(".sms-code");
+  var codeEl = form.querySelector('[name="code"]');
+  var checkBtn = form.querySelector(".sms-check");
+  var timerEl = form.querySelector(".sms-timer");
+  var noteEl = form.querySelector(".sms-note");
+  var errEl = form.querySelector(".err");
+  var sentPhone = "";
+  var deadline = 0;
+  var tick = null;
+  var busy = false;
+  var checking = false;
+  var verified = false;
+  var token = "";
+  var tokenDeadline = 0;
+  function digits(v){ return String(v || "").replace(/\D/g, ""); }
+  function note(text, kind){
+    noteEl.textContent = text || "";
+    noteEl.className = "sms-note" + (kind ? " " + kind : "");
+  }
+  function draw(){
+    var left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+    var m = Math.floor(left / 60), sec = left % 60;
+    timerEl.textContent = m + ":" + (sec < 10 ? "0" : "") + sec;
+    if (left <= 0) {
+      clearInterval(tick); tick = null;
+      if (!verified) note("유효시간이 지났습니다. 다시 받아 주세요.", "bad");
+      sendBtn.disabled = false;
+    }
+  }
+  function startTimer(seconds){
+    deadline = Date.now() + seconds * 1000;
+    if (tick) clearInterval(tick);
+    tick = setInterval(draw, 500);
+    draw();
+  }
+  function unlock(){
+    verified = false;
+    token = "";
+    tokenDeadline = 0;
+    phoneEl.readOnly = false;
+    codeEl.readOnly = false;
+    checkBtn.disabled = false;
+    checkBtn.hidden = false;
+    sendBtn.hidden = false;
+  }
+  function reset(){
+    unlock();
+    sentPhone = "";
+    deadline = 0;
+    if (tick) { clearInterval(tick); tick = null; }
+    box.hidden = true;
+    codeEl.value = "";
+    note("");
+    sendBtn.textContent = "인증번호 받기";
+    sendBtn.disabled = false;
+  }
+  function expired(){ return !sentPhone || Date.now() >= deadline; }
+  phoneEl.addEventListener("input", function(){
+    if (!verified && sentPhone && digits(phoneEl.value) !== sentPhone) reset();
+  });
+  sendBtn.addEventListener("click", function(){
+    if (busy || verified) return;
+    var phone = String(phoneEl.value || "").trim();
+    if (!phone) { note("휴대폰 번호를 입력해 주세요.", "bad"); phoneEl.focus(); return; }
+    busy = true;
+    sendBtn.disabled = true;
+    var label = sendBtn.textContent;
+    sendBtn.textContent = "보내는 중";
+    smsPost("/send-code", {phone: phone}).then(function(r){
+      busy = false;
+      sendBtn.textContent = sentPhone ? "다시 받기" : label;
+      if (r.status === 200 && r.body.ok === true) {
+        sentPhone = digits(phone);
+        box.hidden = false;
+        codeEl.value = "";
+        checkBtn.disabled = false;
+        sendBtn.textContent = "다시 받기";
+        sendBtn.disabled = true;
+        note("인증번호를 문자로 보냈습니다.");
+        startTimer(Number(r.body.expiresIn) || 180);
+        setTimeout(function(){ if (!verified && !expired()) sendBtn.disabled = false; }, 60000);
+        codeEl.focus();
+      } else {
+        sendBtn.disabled = false;
+        note(r.body.message || "인증번호를 보내지 못했습니다. 잠시 후 다시 시도해 주세요.", "bad");
+      }
+    }).catch(function(){
+      busy = false;
+      sendBtn.disabled = false;
+      sendBtn.textContent = sentPhone ? "다시 받기" : label;
+      note("인증번호를 보내지 못했습니다. 잠시 후 다시 시도해 주세요.", "bad");
+    });
+  });
+  function doCheck(){
+    if (checking || verified) return;
+    if (!sentPhone || digits(phoneEl.value) !== sentPhone) { note("인증번호 받기를 눌러 주세요.", "bad"); sendBtn.focus(); return; }
+    if (Date.now() >= deadline) { note("유효시간이 지났습니다. 다시 받아 주세요.", "bad"); return; }
+    var code = digits(codeEl.value);
+    if (!/^\d{6}$/.test(code)) { note("인증번호 6자리를 입력해 주세요.", "bad"); codeEl.focus(); return; }
+    checking = true;
+    checkBtn.disabled = true;
+    smsPost("/verify-code", {phone: String(phoneEl.value || "").trim(), code: code}).then(function(r){
+      checking = false;
+      if (r.status === 200 && r.body.ok === true && r.body.token) {
+        verified = true;
+        token = String(r.body.token);
+        tokenDeadline = Date.now() + (Number(r.body.expiresIn) || 600) * 1000;
+        if (tick) { clearInterval(tick); tick = null; }
+        timerEl.textContent = "";
+        phoneEl.readOnly = true;
+        codeEl.readOnly = true;
+        checkBtn.disabled = true;
+        sendBtn.disabled = true;
+        sendBtn.hidden = true;
+        note("인증되었습니다.", "good");
+        if (errEl && errEl.textContent === "휴대폰 인증을 완료해 주세요.") errEl.textContent = "";
+      } else {
+        checkBtn.disabled = false;
+        note(r.body.message || "확인하지 못했습니다. 잠시 후 다시 눌러 주세요.", "bad");
+        if (r.body.reason === "too_many" || r.body.reason === "expired") {
+          deadline = 0;
+          if (tick) { clearInterval(tick); tick = null; }
+          timerEl.textContent = "0:00";
+          sendBtn.disabled = false;
+          sendBtn.textContent = "다시 받기";
+        }
+        codeEl.focus();
+      }
+    }).catch(function(){
+      checking = false;
+      checkBtn.disabled = false;
+      note("확인하지 못했습니다. 잠시 후 다시 눌러 주세요.", "bad");
+    });
+  }
+  checkBtn.addEventListener("click", doCheck);
+  codeEl.addEventListener("keydown", function(e){
+    if (e.key === "Enter") { e.preventDefault(); doCheck(); }
+  });
+  return {
+    check: function(err){
+      if (verified && digits(phoneEl.value) === sentPhone && Date.now() < tokenDeadline && token) return true;
+      if (verified) { reset(); }
+      err.textContent = "휴대폰 인증을 완료해 주세요.";
+      if (!box.hidden) codeEl.focus(); else sendBtn.focus();
+      return false;
+    },
+    token: function(){ return token; },
+    notVerified: function(){ reset(); },
+    done: function(){ reset(); }
+  };
+}
+function verifySubmit(btn, payload, done){
+  if (btn) {
+    btn.setAttribute("data-sending", "1");
+    btn.disabled = true;
+  }
+  function finish(ok, message, reason){
+    if (btn) {
+      if (ok) btn.setAttribute("data-sending", "done");
+      else { btn.removeAttribute("data-sending"); btn.disabled = false; }
+    }
+    if (ok) trackSubmit();
+    if (done) done(!!ok, message, reason);
+  }
+  smsPost("/verify-submit", payload).then(function(r){
+    finish(r.status === 200 && r.body.ok === true, r.body.message, r.body.reason);
+  }).catch(function(){ finish(false); });
+}
 function postLead(btn, payload, done){
   if (btn) {
     btn.setAttribute("data-sending", "1");
@@ -928,6 +1151,7 @@ var form = document.getElementById("consultForm");
 var err = document.getElementById("consultErr");
 var ok = document.getElementById("consultOk");
 var sendBtn = document.getElementById("consultSend");
+var consultSms = setupSms(form);
 var lastFocus = null;
 function focusables(){
   return Array.prototype.slice.call(dialog.querySelectorAll("button, input, select, summary, [href]")).filter(function(el){ return !el.disabled && el.offsetParent !== null; });
@@ -973,16 +1197,21 @@ form.addEventListener("submit", function(ev){
   err.textContent = "";
   var block = leadBlock(nameEl.value, phoneEl.value, regionEl.value, debtEl.value, agreeEl.checked);
   if (block) { showLeadBlock(block, err, {name:nameEl, phone:phoneEl, region:regionEl, debt:debtEl, agree:agreeEl}); return; }
+  if (!consultSms.check(err)) return;
   trackNaver("submit");
   sending = true;
   sendBtn.textContent = "보내는 중";
-  postLead(sendBtn, leadPayload(nameEl.value, phoneEl.value, regionEl.value, debtEl.value), function(okSend){
+  var payload = leadPayload(nameEl.value, phoneEl.value, regionEl.value, debtEl.value);
+  payload.token = consultSms.token();
+  verifySubmit(sendBtn, payload, function(okSend, message, reason){
     if (!okSend){
       sending = false;
       sendBtn.textContent = "상담 신청";
-      err.textContent = "전송하지 못했습니다. 잠시 후 다시 눌러 주세요.";
+      if (reason === "not_verified") consultSms.notVerified();
+      err.textContent = message || "전송하지 못했습니다. 잠시 후 다시 눌러 주세요.";
       return;
     }
+    consultSms.done();
     document.getElementById("consultTitle").textContent = "접수가 완료되었습니다.";
     document.getElementById("consultIntro").hidden = true;
     form.hidden = true;
@@ -993,6 +1222,7 @@ form.addEventListener("submit", function(ev){
 
 document.querySelectorAll(".quick-form").forEach(function(form){
   var sendBtn = form.querySelector('button[type="submit"]');
+  var sms = setupSms(form);
   function armAgain(){ unlockSentButton(sendBtn); }
   form.addEventListener("input", armAgain);
   form.addEventListener("change", armAgain);
@@ -1010,12 +1240,16 @@ document.querySelectorAll(".quick-form").forEach(function(form){
     ready.textContent = "";
     var block = leadBlock(nameEl.value, phoneEl.value, regionEl.value, debtEl.value, agreeEl && agreeEl.checked);
     if (block) { showLeadBlock(block, err, {name:nameEl, phone:phoneEl, region:regionEl, debt:debtEl, agree:agreeEl}); return; }
+    if (!sms.check(err)) return;
     trackNaver("submit");
     var label = sendBtn.textContent;
     sendBtn.textContent = "보내는 중";
-    postLead(sendBtn, leadPayload(nameEl.value, phoneEl.value, regionEl.value, debtEl.value), function(okSend){
+    var payload = leadPayload(nameEl.value, phoneEl.value, regionEl.value, debtEl.value);
+    payload.token = sms.token();
+    verifySubmit(sendBtn, payload, function(okSend, message, reason){
       sendBtn.textContent = label;
-      if (!okSend){ err.textContent = "전송하지 못했습니다. 잠시 후 다시 눌러 주세요."; return; }
+      if (!okSend){ if (reason === "not_verified") sms.notVerified(); err.textContent = message || "전송하지 못했습니다. 잠시 후 다시 눌러 주세요."; return; }
+      sms.done();
       ready.textContent = "상담 신청이 접수되었습니다. 남겨 주신 번호로 연락드립니다.";
     });
   });
